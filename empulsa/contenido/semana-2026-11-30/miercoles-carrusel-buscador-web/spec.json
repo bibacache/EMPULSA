@@ -1,0 +1,44 @@
+{
+  "formato": "buscador",
+  "slides": [
+    {
+      "consulta": "cerrajero urgencia cerca de mí",
+      "titulo": "Buscaron tu rubro.\nApareció otro.",
+      "resultados": [
+        {
+          "url": "www.cerrajeriarapida.example",
+          "titulo": "Cerrajería Rápida Concepción | Atención 24 horas",
+          "descripcion": "Apertura de puertas, cambio de cerraduras y cotización por WhatsApp.",
+          "estrellas": "★★★★★ 4,8 · 164 reseñas"
+        },
+        {
+          "url": "www.avisosclasificados.example",
+          "titulo": "Cerrajeros en tu comuna: lista 2026",
+          "descripcion": "Listado genérico sin información de contacto."
+        }
+      ]
+    },
+    {
+      "consulta": "cerrajero urgencia cerca de mí",
+      "resultados": [
+        { "tipo": "fantasma", "url": "Resultado 1", "titulo": "Cerrajería Rápida Concepción" },
+        { "tipo": "fantasma", "url": "Resultado 2", "titulo": "Cerrajeros en tu comuna: lista 2026" },
+        { "tipo": "separador", "texto": "…página 2…" },
+        {
+          "tipo": "tuyo",
+          "url": "tu negocio",
+          "titulo": "Tu cerrajería, escondida entre el resto",
+          "descripcion": "Sin web, sin reseñas visibles. El cliente ya llamó a otro antes de encontrarte."
+        }
+      ],
+      "remate": "No te descartaron.\nNunca te vieron."
+    },
+    {
+      "cta": {
+        "titulo": "Estar donde te buscan no es suerte.",
+        "texto": "Escríbenos y te mostramos en una demo en vivo cómo aparece hoy un negocio como el tuyo.",
+        "telefono": "+56 9 3056 9940"
+      }
+    }
+  ]
+}

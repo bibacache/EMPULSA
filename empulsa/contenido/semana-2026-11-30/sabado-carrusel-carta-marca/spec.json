@@ -1,0 +1,29 @@
+{
+  "formato": "carta",
+  "slides": [
+    {
+      "tipo": "sobre",
+      "para": "Para quien contesta, cobra, despacha\ny también sube las historias.",
+      "rotulo": "Abrir si hoy el teléfono no dejó de sonar."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Lo que sí lograste:",
+      "hechas": [
+        "Abrir a tiempo",
+        "Atender cada mensaje",
+        "Resolver al cliente difícil",
+        "Cerrar la caja sin diferencia"
+      ],
+      "pendiente": "Pensar en el próximo mes",
+      "remate": "Eso también cuenta, aunque no se publique."
+    },
+    {
+      "tipo": "carta",
+      "destacado": "Las métricas no muestran cuántas veces dijiste que sí sin que te lo pidieran.",
+      "texto": "Si hoy hiciste tu negocio funcionar un día más, ya es suficiente.",
+      "pd": "P.D. La próxima semana seguimos ordenando lo demás, de a poco.",
+      "firma": "Con cariño, Empulsa"
+    }
+  ]
+}

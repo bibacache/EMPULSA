@@ -1,0 +1,60 @@
+{
+  "formato": "whatsapp",
+  "slides": [
+    {
+      "banner": "Escribió por el anuncio a las 10:15.\nLe respondieron a las 17:00.",
+      "mensajes": [
+        {
+          "de": "cliente",
+          "texto": "Hola, vi el anuncio de la promoción. ¿Todavía está disponible?",
+          "hora": "10:15"
+        }
+      ]
+    },
+    {
+      "mensajes": [
+        {
+          "de": "cliente",
+          "texto": "Hola, vi el anuncio de la promoción. ¿Todavía está disponible?",
+          "hora": "10:15"
+        },
+        { "chip": "6 horas después" },
+        {
+          "de": "cliente",
+          "texto": "¿Hola? ¿Siguen ahí?",
+          "hora": "15:40"
+        },
+        {
+          "de": "cliente",
+          "texto": "Ya compré en otro local, gracias.",
+          "hora": "16:50"
+        }
+      ]
+    },
+    {
+      "mensajes": [
+        {
+          "de": "cliente",
+          "texto": "Ya compré en otro local, gracias.",
+          "hora": "16:50"
+        },
+        {
+          "de": "yo",
+          "texto": "¡Hola! Disculpa la demora, ¿en qué te puedo ayudar?",
+          "hora": "17:00"
+        }
+      ],
+      "nota": "El anuncio funcionó.\nLa respuesta no."
+    },
+    {
+      "cta": {
+        "titulo": "Pagaste para que te escribieran. No para perderlos después.",
+        "textos": [
+          "Seguimiento automático para que ningún lead de un anuncio se enfríe.",
+          "Escríbenos y te mostramos una demo en vivo."
+        ],
+        "telefono": "+56 9 3056 9940"
+      }
+    }
+  ]
+}

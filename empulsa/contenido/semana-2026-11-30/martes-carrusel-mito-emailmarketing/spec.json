@@ -1,0 +1,33 @@
+{
+  "formato": "mito",
+  "slides": [
+    {
+      "portada": {
+        "titulo": "Email marketing",
+        "sub": "Dos cosas que muchos negocios creen"
+      }
+    },
+    {
+      "mito": {
+        "etiqueta": "Lo que se dice",
+        "frase": "Si mando el mismo correo a toda la lista, ya hice email marketing.",
+        "veredicto": "MITO",
+        "explicacion": "Un correo igual para todos se siente genérico y se abre mucho menos que uno que nombra al cliente y lo que dejó pendiente."
+      }
+    },
+    {
+      "mito": {
+        "etiqueta": "Lo que se dice",
+        "frase": "El correo que más se abre es el que cuenta algo que te pasó a ti, no una oferta genérica.",
+        "veredicto": "REALIDAD",
+        "explicacion": "Un correo de bienvenida o de carrito abandonado con tu nombre y lo que dejaste pendiente se abre mucho más que un boletín masivo."
+      }
+    },
+    {
+      "cta": {
+        "titulo": "¿Tus correos [[hablan con cada cliente]]?",
+        "texto": "Armamos tus correos de bienvenida, carrito y reactivación con la voz de tu negocio."
+      }
+    }
+  ]
+}

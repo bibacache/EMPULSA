@@ -1,0 +1,34 @@
+{
+  "formato": "quiz",
+  "slides": [
+    {
+      "pregunta": {
+        "kicker": "Pregunta rápida",
+        "pregunta": "Un cliente te escribe por tercera vez preguntando lo mismo. ¿Qué lo [[evita de verdad]]?",
+        "opciones": [
+          { "l": "A", "t": "Contestar más rápido la próxima vez." },
+          { "l": "B", "t": "Pedirle que tenga paciencia." },
+          { "l": "C", "t": "Tener cada conversación guardada y a la vista, no en la memoria de alguien." }
+        ]
+      }
+    },
+    {
+      "respuesta": {
+        "kicker": "Respuesta",
+        "correcta": "C",
+        "opciones": [
+          { "l": "A", "t": "Contestar más rápido la próxima vez." },
+          { "l": "B", "t": "Pedirle que tenga paciencia." },
+          { "l": "C", "t": "Tener cada conversación guardada y a la vista, no en la memoria de alguien." }
+        ],
+        "explicacion": "[[La C]]. Si cada chat queda registrado en un solo lugar, nadie tiene que acordarse de nada ni el cliente repetir su pregunta."
+      }
+    },
+    {
+      "cierre": {
+        "titulo": "¿Tus conversaciones [[viven en un solo lugar]] o en la memoria de alguien?",
+        "texto": "Cuéntanos en comentarios cómo las manejas hoy."
+      }
+    }
+  ]
+}

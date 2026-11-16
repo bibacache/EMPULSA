@@ -1,0 +1,62 @@
+{
+  "formato": "email",
+  "slides": [
+    {
+      "bandeja": {
+        "buscar": "Bandeja de entrada",
+        "titulo": "¿Cuál abre [[tu cliente]] primero?",
+        "correos": [
+          {
+            "de": "Moda Express",
+            "asunto": "Hasta 50% por tiempo limitado",
+            "vista": "No te quedes fuera de esta oferta",
+            "hora": "09:30",
+            "leido": true
+          },
+          {
+            "de": "Tienda Deportiva Sur",
+            "asunto": "Nuevos modelos esta semana",
+            "vista": "Mira las últimas llegadas",
+            "hora": "08:50",
+            "leido": true
+          },
+          {
+            "de": "Zapatería Paso Firme",
+            "asunto": "Matías, dejaste algo en tu carrito",
+            "vista": "Hola Matías, tus zapatillas siguen esperándote",
+            "hora": "08:20",
+            "destacado": true
+          },
+          {
+            "de": "Librería Central",
+            "asunto": "Ofertas de la semana",
+            "vista": "Revisa los descuentos de esta semana",
+            "hora": "ayer",
+            "leido": true
+          }
+        ],
+        "remate": "El correo que habla de [[ti]] se abre. El masivo se archiva."
+      }
+    },
+    {
+      "correo": {
+        "titulo": "Así se ve un [[correo con contexto]]",
+        "de": "Zapatería Paso Firme",
+        "hora": "08:20",
+        "asunto": "Matías, dejaste algo en tu carrito",
+        "parrafos": [
+          "Hola Matías, vimos que dejaste unas zapatillas en tu carrito.",
+          "Te las dejamos reservadas hasta hoy a las 20:00 para que termines tu compra cuando quieras."
+        ],
+        "boton": "Terminar mi compra",
+        "nota": "Ejemplo ilustrativo"
+      }
+    },
+    {
+      "cta": {
+        "titulo": "Correos que se mandan [[solos]], en el momento correcto.",
+        "texto": "Email marketing para tu negocio. Te mostramos una demo en vivo."
+      }
+    }
+  ]
+}
