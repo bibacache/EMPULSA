@@ -1,0 +1,41 @@
+{
+  "formato": "boleta",
+  "slides": [
+    {
+      "fondo": "#efe6cf",
+      "subtitulo": "BOLETA N° 0008",
+      "titulo": "Lo que te cuesta la temporada alta sin orden",
+      "meta": [
+        ["Fecha", "diciembre"],
+        ["Atendió", "quien alcanzó"]
+      ]
+    },
+    {
+      "fondo": "#e4d9bc",
+      "subtitulo": "DETALLE",
+      "lineas": [
+        { "periodo": "cada anuncio nuevo", "texto": "Más interesados escribiendo al mismo tiempo" },
+        { "periodo": "cada mensaje junto", "texto": "Alguien queda esperando más de lo normal" },
+        { "periodo": "cada semana de diciembre", "texto": "El que no alcanzaste a responder ya compró en otro lado" }
+      ],
+      "codigo": false,
+      "y": 170
+    },
+    {
+      "fondo": "#d8c9a0",
+      "subtitulo": "TOTAL",
+      "total": "Lo que la\ntemporada alta te cobra",
+      "pie": "Se cobra mientras más venden tus anuncios",
+      "sello": "PENDIENTE"
+    },
+    {
+      "fondo": "#efe6cf",
+      "y": 260,
+      "cta": {
+        "titulo": "Esta cuenta se puede ordenar",
+        "texto": "Tu CRM y tu agente de IA responden aunque lleguen muchos a la vez. Te mostramos una demo en vivo.",
+        "telefono": "+56 9 3056 9940"
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "formato": "tierlist",
+  "slides": [
+    {
+      "titulo": "Tier list: los correos que manda tu negocio",
+      "filas": [
+        ["S", "?"],
+        ["A", "?"],
+        ["B", "?"],
+        ["C", "?"],
+        ["D", "?"]
+      ]
+    },
+    {
+      "titulo": "¿Dónde cae el tuyo?",
+      "filas": [
+        ["S", "Bienvenida automática con la voz del negocio"],
+        ["A", "Recordatorio de carrito con el producto exacto"],
+        ["B", "Un boletín mensual con ofertas"],
+        ["C", "El mismo correo para cualquier cliente"],
+        ["D", "No se manda ningún correo de seguimiento"]
+      ]
+    },
+    {
+      "zoom": {
+        "letra": "D",
+        "titulo": "No se manda ningún correo de seguimiento.",
+        "texto": "El cliente compró una vez y ya nadie vuelve a saber de él."
+      }
+    },
+    {
+      "cta": {
+        "titulo": "¿En qué tier están tus correos?",
+        "texto": "Armamos tu email marketing con la voz de tu negocio. Escríbenos y te mostramos una demo en vivo.",
+        "telefono": "+56 9 3056 9940"
+      }
+    }
+  ]
+}

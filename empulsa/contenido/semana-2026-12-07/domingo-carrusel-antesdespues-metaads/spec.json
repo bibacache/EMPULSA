@@ -1,0 +1,56 @@
+{
+  "formato": "antesdespues",
+  "slides": [
+    {
+      "portada": {
+        "titulo": "Tu anuncio generó un lead. [[¿Y después]]?",
+        "sub": "La misma campaña, dos velocidades de respuesta."
+      }
+    },
+    {
+      "partido": {
+        "antes": {
+          "etiqueta": "Antes",
+          "items": [
+            "El lead llega y espera en la bandeja",
+            "Nadie sabe si ya alguien contestó",
+            "Pasan horas sin que nadie lo note"
+          ]
+        },
+        "despues": {
+          "etiqueta": "Después",
+          "items": [
+            "El lead entra directo a tu CRM",
+            "El agente de IA responde con tu guion",
+            "Queda agendado antes de enfriarse"
+          ]
+        }
+      }
+    },
+    {
+      "partido": {
+        "antes": {
+          "etiqueta": "Antes",
+          "items": [
+            "Se gasta en más anuncios para compensar",
+            "El costo por lead sube y sube"
+          ]
+        },
+        "despues": {
+          "etiqueta": "Después",
+          "items": [
+            "Cada lead que ya pagaste se aprovecha",
+            "El costo por cliente agendado baja"
+          ]
+        }
+      }
+    },
+    {
+      "cierre": {
+        "titulo": "¿Cuánto [[se enfría]] un lead en tu negocio?",
+        "texto": "Cuéntanos en comentarios cuánto tardas en responder hoy.",
+        "pie": "Desde Concepción para todo Chile"
+      }
+    }
+  ]
+}

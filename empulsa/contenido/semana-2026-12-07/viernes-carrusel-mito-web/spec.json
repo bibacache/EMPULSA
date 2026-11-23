@@ -1,0 +1,33 @@
+{
+  "formato": "mito",
+  "slides": [
+    {
+      "portada": {
+        "titulo": "Web y SEO",
+        "sub": "Dos cosas que muchos negocios creen"
+      }
+    },
+    {
+      "mito": {
+        "etiqueta": "Lo que se dice",
+        "frase": "Una vez que subes la web, el trabajo ya está hecho.",
+        "veredicto": "MITO",
+        "explicacion": "Tu web necesita que la revises: precios, horarios, fotos y páginas nuevas para que el SEO siga funcionando."
+      }
+    },
+    {
+      "mito": {
+        "etiqueta": "Lo que se dice",
+        "frase": "La mayoría de quienes te buscan lo hacen desde el celular.",
+        "veredicto": "REALIDAD",
+        "explicacion": "Si tu web no se ve bien en el teléfono, se van antes de leer lo que ofreces."
+      }
+    },
+    {
+      "cta": {
+        "titulo": "¿Tu web sigue [[al día]]?",
+        "texto": "Revisamos tu web y SEO contigo. Te mostramos una demo en vivo."
+      }
+    }
+  ]
+}

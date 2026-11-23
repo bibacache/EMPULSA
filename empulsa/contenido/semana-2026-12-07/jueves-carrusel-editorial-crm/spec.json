@@ -1,0 +1,54 @@
+{
+  "formato": "editorial",
+  "slides": [
+    {
+      "titulo": "Le mandaste una cotización. [[¿Te acuerdas cuándo]]?",
+      "acento": "y qué pasó después →",
+      "bloque": {
+        "tipo": "chat",
+        "etiqueta": "WhatsApp",
+        "mensajes": [
+          { "de": "cliente", "texto": "Hola, ¿cuánto sale el arreglo del techo?", "hora": "10:02" },
+          { "de": "cliente", "texto": "¿Al final cuánto me habían dicho?", "hora": "3 semanas después" }
+        ]
+      }
+    },
+    {
+      "titulo": "Con tu CRM, [[nada se pierde]].",
+      "acento": "cada cliente, un paso →",
+      "bloque": {
+        "tipo": "pipeline",
+        "etiqueta": "CRM a tu medida",
+        "columnas": [
+          { "titulo": "Cotizado", "tarjetas": [ { "nombre": "Francisca", "detalle": "ayer 18:20" }, { "nombre": "Gabriel", "detalle": "hace 3 días" } ] },
+          { "titulo": "Esperando respuesta", "tarjetas": [ { "nombre": "Antonia", "detalle": "hoy 09:10", "caliente": true } ] },
+          { "titulo": "Agendado", "tarjetas": [ { "nombre": "Cristóbal", "detalle": "viernes 11:00", "caliente": true }, { "nombre": "Catalina", "detalle": "lunes 16:00", "caliente": true } ] },
+          { "titulo": "Cliente", "tarjetas": [ { "nombre": "Joaquín", "detalle": "seguimiento" } ] }
+        ],
+        "nota": "Ejemplo ilustrativo"
+      }
+    },
+    {
+      "titulo": "Tu CRM [[hace esto]] por ti.",
+      "acento": "sin planillas aparte →",
+      "bloque": {
+        "tipo": "lista",
+        "items": [
+          "Ves en qué quedó cada cotización",
+          "Nadie recibe la misma pregunta dos veces",
+          "Tus seguimientos quedan agendados solos"
+        ]
+      }
+    },
+    {
+      "titulo": "¿Quieres ver tu [[historial ordenado]]?",
+      "acento": "desde Concepción para todo Chile",
+      "bloque": {
+        "tipo": "cta",
+        "texto": "CRM a tu medida para que ninguna cotización se pierda.",
+        "boton": "Escríbenos por WhatsApp →",
+        "telefono": "+56 9 3056 9940"
+      }
+    }
+  ]
+}

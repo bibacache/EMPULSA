@@ -1,0 +1,40 @@
+{
+  "formato": "nota",
+  "slides": [
+    {
+      "nota": {
+        "carpeta": "Mi negocio",
+        "titulo": "Antes de que [[termine el año]]",
+        "fecha": "Martes 21:40",
+        "items": [
+          { "t": "¿Tu horario de diciembre está al día en Instagram y Google?" },
+          { "t": "¿Sabes qué clientes no te han vuelto a escribir este año?" },
+          { "t": "¿Tus anuncios siguen con el mismo objetivo de marzo?" },
+          { "t": "¿Alguien quedó esperando una cotización?" },
+          { "t": "¿Tienes armado el correo de fin de año?" }
+        ]
+      }
+    },
+    {
+      "nota": {
+        "carpeta": "Mi negocio",
+        "titulo": "Si respondiste que no",
+        "fecha": "Esto lo ordena cada cosa",
+        "items": [
+          { "t": "Horario de diciembre → web y SEO al día", "hecho": true },
+          { "t": "Clientes que no vuelven → email marketing", "hecho": true },
+          { "t": "Anuncios sin revisar → Meta Ads con objetivo", "hecho": true },
+          { "t": "Cotización pendiente → CRM a tu medida", "hecho": true },
+          { "t": "Mensajes del fin de semana → agente de IA", "hecho": true }
+        ]
+      }
+    },
+    {
+      "cierre": {
+        "titulo": "¿Qué te falta [[antes de enero]]?",
+        "texto": "Cuéntanos en los comentarios cuál de estas te tomó por sorpresa.",
+        "pie": "Desde Concepción para todo Chile"
+      }
+    }
+  ]
+}

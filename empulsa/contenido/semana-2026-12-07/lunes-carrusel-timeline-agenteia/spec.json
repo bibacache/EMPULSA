@@ -1,0 +1,31 @@
+{
+  "formato": "timeline",
+  "slides": [
+    {
+      "titulo": "Sin agente de IA: un viernes a las [[22:30]]",
+      "nota": "Ejemplo ilustrativo",
+      "hitos": [
+        { "hora": "Viernes 22:30", "texto": "Pregunta si hacen despacho a otra comuna", "estado": "neutro" },
+        { "hora": "Sábado 11:00", "texto": "Nadie ha abierto el chat todavía", "estado": "mal" },
+        { "hora": "Sábado 19:00", "texto": "Responden, pero ya compró en otro lado", "estado": "mal" },
+        { "hora": "Domingo", "texto": "El mensaje queda sin cerrar", "estado": "mal" }
+      ]
+    },
+    {
+      "titulo": "Con agente de IA: el mismo [[viernes 22:30]]",
+      "nota": "Ejemplo ilustrativo",
+      "hitos": [
+        { "hora": "Viernes 22:30", "texto": "Pregunta si hacen despacho a otra comuna", "estado": "ok" },
+        { "hora": "Viernes 22:31", "texto": "El agente responde con el guion y confirma la zona", "estado": "ok" },
+        { "hora": "Viernes 22:33", "texto": "Pide los datos para la boleta", "estado": "ok" },
+        { "hora": "Sábado 09:00", "texto": "Queda agendado el despacho, sin que nadie se levante antes", "estado": "ok" }
+      ]
+    },
+    {
+      "cta": {
+        "titulo": "¿Quieres que tu negocio [[nunca cierre]]?",
+        "texto": "Un agente de IA con tu guion responde incluso a las 22:30. Te mostramos una demo en vivo."
+      }
+    }
+  ]
+}
