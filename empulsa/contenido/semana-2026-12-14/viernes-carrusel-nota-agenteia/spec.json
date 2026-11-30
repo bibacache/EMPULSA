@@ -1,0 +1,65 @@
+{
+  "formato": "nota",
+  "slides": [
+    {
+      "nota": {
+        "carpeta": "Mi negocio",
+        "titulo": "Antes de que termine el año",
+        "fecha": "Viernes 2026",
+        "items": [
+          {
+            "t": "¿Cuántos mensajes respondiste tú solo, de noche o fin de semana?"
+          },
+          {
+            "t": "¿Sabes cuántas cotizaciones quedaron sin cerrar este año?"
+          },
+          {
+            "t": "¿Tu web muestra el horario de enero actualizado?"
+          },
+          {
+            "t": "¿Tus anuncios de diciembre tienen seguimiento o se apagan solos?"
+          },
+          {
+            "t": "¿Les escribiste a los clientes que no ves hace meses?"
+          }
+        ]
+      }
+    },
+    {
+      "nota": {
+        "carpeta": "Mi negocio",
+        "titulo": "Si respondiste que sí a alguna",
+        "fecha": "Esto se ordena antes de enero",
+        "items": [
+          {
+            "t": "Mensajes fuera de horario → agente de IA con guion",
+            "hecho": true
+          },
+          {
+            "t": "Cotizaciones sin cerrar → CRM a tu medida",
+            "hecho": true
+          },
+          {
+            "t": "Horario sin actualizar → web y SEO",
+            "hecho": true
+          },
+          {
+            "t": "Anuncios sin seguimiento → Meta Ads con estrategia",
+            "hecho": true
+          },
+          {
+            "t": "Clientes que no vuelven → email marketing",
+            "hecho": true
+          }
+        ]
+      }
+    },
+    {
+      "cierre": {
+        "titulo": "Guarda esta nota para [[la primera semana de enero]].",
+        "texto": "Si quieres revisarla con tu negocio, te mostramos una demo en vivo.",
+        "pie": "Desde Concepción para todo Chile"
+      }
+    }
+  ]
+}

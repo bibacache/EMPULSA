@@ -1,0 +1,55 @@
+{
+  "formato": "buscador",
+  "slides": [
+    {
+      "consulta": "clínica dental cerca de mí",
+      "titulo": "Buscaron tu rubro.\nApareció otro.",
+      "resultados": [
+        {
+          "url": "www.sonrisanorte.example",
+          "titulo": "Clínica Dental Sonrisa Norte | Urgencias y ortodoncia",
+          "descripcion": "Agenda online, planes dentales y atención de urgencia.",
+          "estrellas": "★★★★★ 4,8 · 164 reseñas"
+        },
+        {
+          "url": "www.directorio-salud.example",
+          "titulo": "Las 10 clínicas dentales de tu comuna",
+          "descripcion": "Listado genérico sin información de contacto."
+        }
+      ]
+    },
+    {
+      "consulta": "clínica dental cerca de mí",
+      "resultados": [
+        {
+          "tipo": "fantasma",
+          "url": "Resultado 1",
+          "titulo": "Clínica Dental Sonrisa Norte"
+        },
+        {
+          "tipo": "fantasma",
+          "url": "Resultado 2",
+          "titulo": "Las 10 clínicas dentales de tu comuna"
+        },
+        {
+          "tipo": "separador",
+          "texto": "…página 3…"
+        },
+        {
+          "tipo": "tuyo",
+          "url": "tu negocio",
+          "titulo": "Tu clínica, escondida entre el resto",
+          "descripcion": "Sin web, sin reseñas visibles. El paciente ya eligió antes de llegar a ti."
+        }
+      ],
+      "remate": "No te descartaron.\nNunca te vieron."
+    },
+    {
+      "cta": {
+        "titulo": "Estar donde te buscan no es suerte.",
+        "texto": "Escríbenos y te mostramos en una demo en vivo cómo aparece hoy un negocio como el tuyo.",
+        "telefono": "+56 9 3056 9940"
+      }
+    }
+  ]
+}

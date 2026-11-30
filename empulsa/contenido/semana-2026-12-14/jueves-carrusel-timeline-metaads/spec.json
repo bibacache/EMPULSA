@@ -1,0 +1,63 @@
+{
+  "formato": "timeline",
+  "slides": [
+    {
+      "titulo": "Sin seguimiento: un lead de diciembre en [[48 horas]]",
+      "nota": "Ejemplo ilustrativo",
+      "hitos": [
+        {
+          "hora": "Lunes 12:00",
+          "texto": "Hace clic en el anuncio de regalos y pregunta precio",
+          "estado": "neutro"
+        },
+        {
+          "hora": "Lunes 18:00",
+          "texto": "Nadie le ha respondido todavía",
+          "estado": "mal"
+        },
+        {
+          "hora": "Martes 15:00",
+          "texto": "Pregunta de nuevo si todavía hay stock",
+          "estado": "mal"
+        },
+        {
+          "hora": "Miércoles 12:00",
+          "texto": "Ya compró el regalo en otro negocio",
+          "estado": "mal"
+        }
+      ]
+    },
+    {
+      "titulo": "Con seguimiento: las mismas [[48 horas]]",
+      "nota": "Ejemplo ilustrativo",
+      "hitos": [
+        {
+          "hora": "Lunes 12:00",
+          "texto": "Queda registrado como lead nuevo de la campaña",
+          "estado": "ok"
+        },
+        {
+          "hora": "Lunes 12:40",
+          "texto": "Recibe el precio y el stock disponible",
+          "estado": "ok"
+        },
+        {
+          "hora": "Martes 10:00",
+          "texto": "Recordatorio automático antes de que se enfríe",
+          "estado": "ok"
+        },
+        {
+          "hora": "Miércoles 12:00",
+          "texto": "Confirma el pedido para retirar antes de Navidad",
+          "estado": "ok"
+        }
+      ]
+    },
+    {
+      "cta": {
+        "titulo": "¿Tus anuncios de diciembre tienen seguimiento o se enfrían solos?",
+        "texto": "Campañas de Meta Ads con seguimiento ordenado para que ningún lead se pierda. Te mostramos una demo en vivo."
+      }
+    }
+  ]
+}

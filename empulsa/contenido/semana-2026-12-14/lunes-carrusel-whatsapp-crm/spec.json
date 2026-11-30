@@ -1,0 +1,62 @@
+{
+  "formato": "whatsapp",
+  "slides": [
+    {
+      "banner": "Te escribió por Instagram.\nTe volvió a escribir por WhatsApp.",
+      "mensajes": [
+        {
+          "de": "cliente",
+          "texto": "Hola, los vi en Instagram. ¿Hacen despacho a Chiguayante?",
+          "hora": "09:15"
+        }
+      ]
+    },
+    {
+      "mensajes": [
+        {
+          "de": "cliente",
+          "texto": "Hola, los vi en Instagram. ¿Hacen despacho a Chiguayante?",
+          "hora": "09:15"
+        },
+        {
+          "chip": "Por WhatsApp, 2 horas después"
+        },
+        {
+          "de": "cliente",
+          "texto": "Hola, soy el mismo de Instagram. ¿Despachan a Chiguayante?",
+          "hora": "11:20"
+        },
+        {
+          "de": "yo",
+          "texto": "Hola, ¿me repites tu consulta? No tengo el hilo anterior.",
+          "hora": "11:45"
+        }
+      ]
+    },
+    {
+      "mensajes": [
+        {
+          "de": "cliente",
+          "texto": "Hola, soy el mismo de Instagram. ¿Despachan a Chiguayante?",
+          "hora": "11:20"
+        },
+        {
+          "de": "yo",
+          "texto": "Hola, ¿me repites tu consulta? No tengo el hilo anterior.",
+          "hora": "11:45"
+        }
+      ],
+      "nota": "El cliente era el mismo.\nLa conversación, no."
+    },
+    {
+      "cta": {
+        "titulo": "¿Tus conversaciones se pierden entre Instagram y WhatsApp?",
+        "textos": [
+          "Un CRM a tu medida junta cada chat en una sola ficha, sin importar el canal.",
+          "Escríbenos y te mostramos una demo en vivo."
+        ],
+        "telefono": "+56 9 3056 9940"
+      }
+    }
+  ]
+}

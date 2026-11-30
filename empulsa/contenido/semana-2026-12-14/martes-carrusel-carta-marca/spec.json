@@ -1,0 +1,29 @@
+{
+  "formato": "carta",
+  "slides": [
+    {
+      "tipo": "sobre",
+      "para": "Para quien este año respondió\ncada mensaje, hasta el último.",
+      "rotulo": "Abrir en la última semana del año, antes de hacer cuentas."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Este año:",
+      "hechas": [
+        "Respondiste en días de lluvia y de sol",
+        "Volviste a explicar lo mismo sin enojarte",
+        "Abriste aunque no tenías ganas",
+        "Seguiste ahí en enero, en julio y en diciembre"
+      ],
+      "pendiente": "Anotar todo lo bueno que no sale en ningún reporte",
+      "remate": "Eso no cabe en una planilla."
+    },
+    {
+      "tipo": "carta",
+      "destacado": "No todo lo que hiciste este año se puede medir.",
+      "texto": "La clienta que volvió solo para agradecer, el comentario que te hizo sonreír un martes cualquiera: eso también fue el año.",
+      "pd": "P.D. El próximo año seguimos ordenando lo que sí se puede medir, de a poco.",
+      "firma": "Con cariño, Empulsa"
+    }
+  ]
+}
