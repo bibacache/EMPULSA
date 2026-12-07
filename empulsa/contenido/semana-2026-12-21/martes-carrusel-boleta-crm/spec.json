@@ -1,0 +1,56 @@
+{
+  "formato": "boleta",
+  "slides": [
+    {
+      "fondo": "#eee3cf",
+      "subtitulo": "BOLETA N° 0002",
+      "titulo": "Lo que te cuesta no ordenar tus clientes",
+      "meta": [
+        [
+          "Fecha",
+          "cada semana"
+        ],
+        [
+          "Atendió",
+          "quien contestó primero"
+        ]
+      ]
+    },
+    {
+      "fondo": "#e4d0a0",
+      "subtitulo": "DETALLE",
+      "lineas": [
+        {
+          "periodo": "cada cliente nuevo",
+          "texto": "Volver a preguntar lo que ya te había dicho"
+        },
+        {
+          "periodo": "cada cotización",
+          "texto": "Un seguimiento que depende de la memoria, no de un sistema"
+        },
+        {
+          "periodo": "cada semana",
+          "texto": "Citas que se cruzan o se olvidan"
+        }
+      ],
+      "codigo": false,
+      "y": 170
+    },
+    {
+      "fondo": "#c9a66b",
+      "subtitulo": "TOTAL",
+      "total": "Clientes que se\nsienten un número",
+      "pie": "Se cobra cada mes",
+      "sello": "PENDIENTE"
+    },
+    {
+      "fondo": "#efe6cf",
+      "y": 260,
+      "cta": {
+        "titulo": "Este desorden se puede ordenar.",
+        "texto": "Escríbenos y te mostramos una demo en vivo.",
+        "telefono": "+56 9 3056 9940"
+      }
+    }
+  ]
+}

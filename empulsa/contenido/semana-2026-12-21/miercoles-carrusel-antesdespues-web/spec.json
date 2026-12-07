@@ -1,0 +1,58 @@
+{
+  "formato": "antesdespues",
+  "slides": [
+    {
+      "portada": {
+        "titulo": "Tu negocio, [[antes y después]] en diciembre",
+        "sub": "La misma búsqueda, dos finales distintos"
+      }
+    },
+    {
+      "partido": {
+        "antes": {
+          "etiqueta": "Antes",
+          "items": [
+            "Buscan tu rubro para un regalo de navidad",
+            "Apareces en la página 2, si acaso",
+            "El cliente compra donde sí aparece"
+          ]
+        },
+        "despues": {
+          "etiqueta": "Después",
+          "items": [
+            "Tu web está lista para esa búsqueda",
+            "Apareces entre los primeros resultados",
+            "El cliente llega directo a ti"
+          ]
+        }
+      }
+    },
+    {
+      "partido": {
+        "antes": {
+          "etiqueta": "Antes",
+          "items": [
+            "Tu web no carga bien desde el celular",
+            "El cliente se cansa de esperar",
+            "Cierra la pestaña y busca otra opción"
+          ]
+        },
+        "despues": {
+          "etiqueta": "Después",
+          "items": [
+            "Tu web carga rápido en el celular",
+            "El cliente alcanza a ver lo que ofreces",
+            "Te escribe en vez de cerrar la pestaña"
+          ]
+        }
+      }
+    },
+    {
+      "cierre": {
+        "titulo": "¿Qué [[pantalla]] vive tu negocio hoy?",
+        "texto": "Cuéntanos en comentarios. Si quieres verlo con tu negocio, te mostramos una demo en vivo.",
+        "pie": "Desde Concepción para todo Chile"
+      }
+    }
+  ]
+}

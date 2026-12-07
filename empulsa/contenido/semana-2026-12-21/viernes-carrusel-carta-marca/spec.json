@@ -1,0 +1,29 @@
+{
+  "formato": "carta",
+  "slides": [
+    {
+      "tipo": "sobre",
+      "para": "Para quien trabaja esta semana\nmientras todos festejan.",
+      "rotulo": "Abrir en la semana más movida del año."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Esta semana:",
+      "hechas": [
+        "Atender el doble de mensajes",
+        "Despachar antes de que cierre el local",
+        "Sonreír aunque ya no quedaran fuerzas",
+        "Decir feliz navidad entre cliente y cliente"
+      ],
+      "pendiente": "Pensar un rato en ti",
+      "remate": "Eso tampoco se compra en ninguna parte."
+    },
+    {
+      "tipo": "carta",
+      "destacado": "Mientras todos reciben, tú sigues entregando.",
+      "texto": "Si esta semana hiciste que el negocio funcionara para que otros tuvieran una buena navidad, ya hiciste bastante.",
+      "pd": "P.D. En enero seguimos ordenando lo que se pueda ordenar, de a poco.",
+      "firma": "Con cariño, Empulsa"
+    }
+  ]
+}

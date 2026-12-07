@@ -1,0 +1,34 @@
+{
+  "formato": "mito",
+  "slides": [
+    {
+      "portada": {
+        "titulo": "Agente de IA",
+        "sub": "Dos cosas que se dicen de un chat automático"
+      }
+    },
+    {
+      "mito": {
+        "etiqueta": "Lo que se dice",
+        "frase": "Un agente de IA suena robótico y aleja al cliente.",
+        "veredicto": "A MEDIAS",
+        "explicacion": "Si responde con un guion genérico, sí. Si el guion lo armaste tú, con tu forma de hablar, el cliente casi no nota la diferencia."
+      }
+    },
+    {
+      "mito": {
+        "etiqueta": "Lo que se dice",
+        "frase": "Si el agente responde, ya no necesito mirar el WhatsApp.",
+        "veredicto": "MITO",
+        "explicacion": "El agente ordena lo de siempre y responde fuera de horario. Lo urgente o lo que puede cerrar una venta grande sigue necesitando que tú lo veas."
+      }
+    },
+    {
+      "cta": {
+        "titulo": "¿Quieres ver cómo [[responde]] tu agente?",
+        "texto": "Lo armamos contigo, con tu forma de hablar, y te mostramos una demo en vivo.",
+        "telefono": "+56 9 3056 9940"
+      }
+    }
+  ]
+}

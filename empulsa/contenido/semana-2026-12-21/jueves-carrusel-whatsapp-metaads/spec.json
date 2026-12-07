@@ -1,0 +1,57 @@
+{
+  "formato": "whatsapp",
+  "slides": [
+    {
+      "banner": "Vio tu anuncio.\nTe escribió entre risas de cumpleaños.",
+      "mensajes": [
+        {
+          "de": "cliente",
+          "texto": "Hola, vi el anuncio de las clases. ¿Quedan cupos para marzo?",
+          "hora": "19:40"
+        }
+      ]
+    },
+    {
+      "mensajes": [
+        {
+          "de": "cliente",
+          "texto": "Hola, vi el anuncio de las clases. ¿Quedan cupos para marzo?",
+          "hora": "19:40"
+        },
+        {
+          "chip": "3 días después"
+        },
+        {
+          "de": "cliente",
+          "texto": "¿Alguien ahí? Ya me inscribí en otro lugar.",
+          "hora": "20:15"
+        }
+      ]
+    },
+    {
+      "mensajes": [
+        {
+          "de": "cliente",
+          "texto": "¿Alguien ahí? Ya me inscribí en otro lugar.",
+          "hora": "20:15"
+        },
+        {
+          "de": "yo",
+          "texto": "¡Hola! Disculpa la demora, recién vi tu mensaje entre tantos chats.",
+          "hora": "09:02"
+        }
+      ],
+      "nota": "El anuncio trajo el lead.\nSe perdió entre los chats de siempre."
+    },
+    {
+      "cta": {
+        "titulo": "¿Sabes cuáles chats vienen de tus anuncios?",
+        "textos": [
+          "Separamos los leads de Meta Ads del resto de tus conversaciones y les damos seguimiento.",
+          "Escríbenos y te mostramos una demo en vivo."
+        ],
+        "telefono": "+56 9 3056 9940"
+      }
+    }
+  ]
+}
