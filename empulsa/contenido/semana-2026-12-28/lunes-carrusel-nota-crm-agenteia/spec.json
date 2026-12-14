@@ -1,0 +1,65 @@
+{
+  "formato": "nota",
+  "slides": [
+    {
+      "nota": {
+        "carpeta": "Negocio 2027",
+        "titulo": "Propósitos para enero",
+        "fecha": "Lista nueva, letra chica",
+        "items": [
+          {
+            "t": "¿Vas a seguir respondiendo tarde los mensajes fuera de horario?"
+          },
+          {
+            "t": "¿Sigues anotando las cotizaciones en cuadernos distintos?"
+          },
+          {
+            "t": "¿Tu web dice lo mismo que decía todo el año pasado?"
+          },
+          {
+            "t": "¿Le mandas el mismo correo a todos tus clientes?"
+          },
+          {
+            "t": "¿Tus anuncios siguen sin un objetivo claro?"
+          }
+        ]
+      }
+    },
+    {
+      "nota": {
+        "carpeta": "Negocio 2027",
+        "titulo": "Los dos que más cuestan",
+        "fecha": "Si se postergan otro año",
+        "items": [
+          {
+            "t": "Mensajes fuera de horario → agente de IA con guion",
+            "hecho": true
+          },
+          {
+            "t": "Cotizaciones en cuadernos distintos → CRM a tu medida",
+            "hecho": true
+          },
+          {
+            "t": "Web que no se actualiza → web y SEO",
+            "hecho": true
+          },
+          {
+            "t": "El mismo correo para todos → email marketing",
+            "hecho": true
+          },
+          {
+            "t": "Anuncios sin objetivo → Meta Ads con estrategia",
+            "hecho": true
+          }
+        ]
+      }
+    },
+    {
+      "cierre": {
+        "titulo": "¿Cuál de estos propósitos [[vas a tachar primero]]?",
+        "texto": "Cuéntanos en los comentarios cuál te complica más este año.",
+        "pie": "Desde Concepción para todo Chile"
+      }
+    }
+  ]
+}

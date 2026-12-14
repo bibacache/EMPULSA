@@ -1,0 +1,59 @@
+{
+  "formato": "boleta",
+  "slides": [
+    {
+      "fondo": "#efe6cf",
+      "subtitulo": "BOLETA N° 0002",
+      "titulo": "Lo que te cuesta no ordenar tus clientes en enero",
+      "meta": [
+        [
+          "Fecha",
+          "después de las fiestas"
+        ],
+        [
+          "Atendió",
+          "nadie a tiempo"
+        ]
+      ]
+    },
+    {
+      "fondo": "#e8ddb5",
+      "subtitulo": "DETALLE",
+      "lineas": [
+        {
+          "cantidad": "cada cliente",
+          "periodo": "de diciembre",
+          "texto": "Vuelve a preguntar algo que ya había dicho"
+        },
+        {
+          "cantidad": "cada cambio",
+          "periodo": "o devolución",
+          "texto": "Nadie recuerda en qué quedó la conversación"
+        },
+        {
+          "cantidad": "cada contacto",
+          "periodo": "nuevo del mes",
+          "texto": "Se mezcla con los de la temporada alta"
+        }
+      ],
+      "codigo": false,
+      "y": 170
+    },
+    {
+      "fondo": "#d9c9a3",
+      "subtitulo": "TOTAL",
+      "total": "Lo que hoy\nse pierde entre el bullicio",
+      "pie": "Se cobra en cada cliente que no vuelve",
+      "sello": "PENDIENTE"
+    },
+    {
+      "fondo": "#efe6cf",
+      "y": 260,
+      "cta": {
+        "titulo": "Ordena a tus clientes antes de que se te mezclen.",
+        "texto": "Escríbenos y te mostramos una demo en vivo.",
+        "telefono": "+56 9 3056 9940"
+      }
+    }
+  ]
+}

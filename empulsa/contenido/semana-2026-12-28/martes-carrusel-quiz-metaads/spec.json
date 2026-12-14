@@ -1,0 +1,53 @@
+{
+  "formato": "quiz",
+  "slides": [
+    {
+      "pregunta": {
+        "kicker": "Pregunta rápida",
+        "pregunta": "Gastaste toda la semana en Meta Ads y no sabes qué anuncio funcionó. ¿Qué debías tener claro [[antes de subirlo]]?",
+        "opciones": [
+          {
+            "l": "A",
+            "t": "Subir el anuncio y ver qué pasa."
+          },
+          {
+            "l": "B",
+            "t": "Elegir una sola red social y listo."
+          },
+          {
+            "l": "C",
+            "t": "Un objetivo claro: que escriban, que compren o que agenden."
+          }
+        ]
+      }
+    },
+    {
+      "respuesta": {
+        "kicker": "Respuesta",
+        "correcta": "C",
+        "opciones": [
+          {
+            "l": "A",
+            "t": "Subir el anuncio y ver qué pasa."
+          },
+          {
+            "l": "B",
+            "t": "Elegir una sola red social y listo."
+          },
+          {
+            "l": "C",
+            "t": "Un objetivo claro: que escriban, que compren o que agenden."
+          }
+        ],
+        "explicacion": "[[Un objetivo claro]] permite medir si el anuncio funcionó de verdad, no solo cuánta gente lo vio."
+      }
+    },
+    {
+      "cierre": {
+        "titulo": "¿Sabes cuál es el objetivo de [[tu última campaña]]?",
+        "texto": "Cuéntanos en los comentarios qué objetivo le pusiste, o si no le pusiste ninguno.",
+        "pie": "Desde Concepción para todo Chile"
+      }
+    }
+  ]
+}

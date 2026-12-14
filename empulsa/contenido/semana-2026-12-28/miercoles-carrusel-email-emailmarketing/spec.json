@@ -1,0 +1,62 @@
+{
+  "formato": "email",
+  "slides": [
+    {
+      "bandeja": {
+        "buscar": "Bandeja de entrada",
+        "titulo": "¿Cuál abre [[tu cliente]] primero?",
+        "correos": [
+          {
+            "de": "Tienda Centro",
+            "asunto": "Liquidación de enero: hasta agotar stock",
+            "vista": "Todo con descuento esta semana",
+            "hora": "09:40",
+            "leido": true
+          },
+          {
+            "de": "Revista Hogar",
+            "asunto": "Tu boletín de enero ya está aquí",
+            "vista": "Las tendencias del mes",
+            "hora": "08:55",
+            "leido": true
+          },
+          {
+            "de": "Peluquería Raíces",
+            "asunto": "Matías, tu corte de enero te está esperando",
+            "vista": "Hola Matías, hace semanas que no vienes",
+            "hora": "08:20",
+            "destacado": true
+          },
+          {
+            "de": "Ferretería Sur",
+            "asunto": "Promoción de la semana",
+            "vista": "Revisa los precios de esta semana",
+            "hora": "ayer",
+            "leido": true
+          }
+        ],
+        "remate": "El correo que habla de [[ti]] se abre. El masivo se archiva."
+      }
+    },
+    {
+      "correo": {
+        "titulo": "Así se ve un [[correo con contexto]]",
+        "de": "Peluquería Raíces",
+        "hora": "08:20",
+        "asunto": "Matías, tu corte de enero te está esperando",
+        "parrafos": [
+          "Hola Matías, la última vez viniste a mediados de noviembre.",
+          "Si quieres volver a tu corte de siempre, te dejamos la hora que más te acomode."
+        ],
+        "boton": "Agendar mi hora",
+        "nota": "Ejemplo ilustrativo"
+      }
+    },
+    {
+      "cta": {
+        "titulo": "Correos que [[se mandan solos]], en el momento correcto.",
+        "texto": "Email marketing para tu negocio. Te mostramos una demo en vivo."
+      }
+    }
+  ]
+}

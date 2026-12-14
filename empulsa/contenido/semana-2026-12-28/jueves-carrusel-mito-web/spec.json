@@ -1,0 +1,33 @@
+{
+  "formato": "mito",
+  "slides": [
+    {
+      "portada": {
+        "titulo": "Web y SEO",
+        "sub": "Dos cosas que muchos negocios creen"
+      }
+    },
+    {
+      "mito": {
+        "etiqueta": "Lo que se dice",
+        "frase": "Si tengo Instagram, ya aparezco en Google cuando me buscan.",
+        "veredicto": "A MEDIAS",
+        "explicacion": "Apareces cuando buscan tu nombre, no cuando alguien busca el servicio sin saber quién eres."
+      }
+    },
+    {
+      "mito": {
+        "etiqueta": "Lo que se dice",
+        "frase": "Las palabras clave de tu web se escriben una vez y quedan para siempre.",
+        "veredicto": "MITO",
+        "explicacion": "Lo que la gente busca cambia con la temporada: en enero no se busca lo mismo que en diciembre."
+      }
+    },
+    {
+      "cta": {
+        "titulo": "¿Quieres que tu web [[aparezca cuando te buscan]]?",
+        "texto": "Revisamos tu web y SEO y te mostramos una demo en vivo."
+      }
+    }
+  ]
+}
